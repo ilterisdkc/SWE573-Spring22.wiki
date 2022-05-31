@@ -1,0 +1,1 @@
+![Figure 1: Unauthorized Homepage](C:\Users\ilterisci\Desktop\MockUps\LandingPage)
