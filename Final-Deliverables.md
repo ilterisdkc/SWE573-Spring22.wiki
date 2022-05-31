@@ -4,3 +4,4 @@
 ## Mock Ups - [Mock Ups](https://github.com/ilterisdkc/SWE573-Spring22/wiki/Mock-Ups)
 ## System Manual - [System Manual](https://github.com/ilterisdkc/SWE573-Spring22/wiki/System-Manual)
 ## User Manual - [User Manual](https://github.com/ilterisdkc/SWE573-Spring22/wiki/User-Manual)
+## Project Plan - [Project Plan - Gant Chart](https://github.com/ilterisdkc/SWE573-Spring22/wiki/Project-Plan)
