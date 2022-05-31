@@ -22,4 +22,5 @@ The functional requirements for coLearn Web Application is listed as user storie
 21.	As a user I need to see the details of the Learning Spaces with the existing quizzes and subjects to decide to contribute as a coLearner or not.
 22.	As a user, I need to see the coLearners in the Learning Space so that I can see the necessity of the learning space 
 23.	As a user, I need to navigate to Learning Spaces, Quizzes and Subjects to create, update and delete so that I can reflect my contribution to the contents.
-24.	As a user, I need to log out so that I can comfortably leave my session.
+24.	As a user, I need to search for learning spaces from the existing ones, so that I can find my interests and join others.
+25.	As a user, I need to log out so that I can comfortably leave my session.
